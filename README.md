@@ -30,6 +30,10 @@ ramas, merges y resolución de conflictos.
 - [APIs REST](backend/apis-rest.md)
 - [Seguridad](backend/seguridad.md)
 
+### Recursos
+
+- [Glosario](recursos/glosario.md)
+
 ## Contribuciones
 
 Este repositorio es una práctica individual. Si encuentras algún fallo o quieres
