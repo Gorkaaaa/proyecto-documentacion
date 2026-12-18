@@ -30,3 +30,7 @@ HTML (HyperText Markup Language) es el lenguaje que da estructura a una página 
 ## Etiquetas semánticas
 
 `<header>`, `<nav>`, `<main>`, `<section>`, `<article>` y `<footer>` ayudan a que el código se entienda mejor y mejoran la accesibilidad.
+
+## Formularios
+
+Se crean con la etiqueta <form> y campos como <input>, <select> y <textarea>.
