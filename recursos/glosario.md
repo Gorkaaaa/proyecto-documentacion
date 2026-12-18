@@ -15,3 +15,4 @@ Términos que aparecen en la documentación.
 - **Merge**: unir los cambios de dos ramas.
 - **Framework**: conjunto de herramientas que sirve de base para crear aplicaciones.
 - **Responsive**: diseño que se adapta a cualquier tamaño de pantalla.
+- **Pull**: traer a mi repositorio los cambios que hay en el remoto.
