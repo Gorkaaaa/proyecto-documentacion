@@ -21,3 +21,7 @@
 - Aparecen frameworks como Angular, React y Vue.
 
 Para ampliar: [Historia de la web en Wikipedia](https://es.wikipedia.org/wiki/Historia_de_la_World_Wide_Web).
+
+## Estándares
+
+El W3C y el WHATWG son las organizaciones que definen los estándares de HTML y CSS.
