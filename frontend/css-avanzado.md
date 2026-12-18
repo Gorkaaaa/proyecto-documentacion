@@ -53,3 +53,7 @@ Con `@media` se cambia el diseño según el tamaño de pantalla.
   .galeria { grid-template-columns: 1fr; }
 }
 ```
+
+## Transiciones
+
+La propiedad transition permite animar cambios, por ejemplo al pasar el ratón por encima.
