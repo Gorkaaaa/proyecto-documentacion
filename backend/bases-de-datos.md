@@ -41,3 +41,7 @@ Guardan los datos de otra forma, por ejemplo documentos JSON. El más conocido e
 - **R**ead: consultar.
 - **U**pdate: actualizar.
 - **D**elete: borrar.
+
+## ORM
+
+Un ORM como Sequelize o Eloquent permite usar la base de datos con objetos en vez de escribir SQL.
