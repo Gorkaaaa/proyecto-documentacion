@@ -33,3 +33,7 @@ servidor.listen(3000);
 - Hosting compartido.
 - VPS (servidor virtual).
 - Plataformas en la nube como AWS o Vercel.
+
+## Variables de entorno
+
+La configuración (puertos, claves) se guarda en un archivo .env que no se sube a Git.
