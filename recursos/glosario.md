@@ -13,3 +13,5 @@ Términos que aparecen en la documentación.
 - **Commit**: foto del estado del proyecto en Git.
 - **Branch**: rama, línea de desarrollo independiente.
 - **Merge**: unir los cambios de dos ramas.
+- **Framework**: conjunto de herramientas que sirve de base para crear aplicaciones.
+- **Responsive**: diseño que se adapta a cualquier tamaño de pantalla.
