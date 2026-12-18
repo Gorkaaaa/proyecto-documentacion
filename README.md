@@ -1,0 +1,12 @@
+# Guía Completa de Desarrollo Web
+
+Documentación técnica sobre desarrollo web hecha como práctica de Git y GitHub.
+Recoge conceptos de introducción, frontend y backend en archivos Markdown
+organizados por carpetas. El repositorio se ha ido construyendo con commits,
+ramas, merges y resolución de conflictos.
+
+**Autor:** Gorka El Bochi  
+**Fecha:** 18 de diciembre de 2026
+
+## Tabla de contenidos
+
