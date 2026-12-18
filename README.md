@@ -34,6 +34,14 @@ ramas, merges y resolución de conflictos.
 
 - [Glosario](recursos/glosario.md)
 
+### Capturas
+
+![Árbol de ramas](imagenes/arbol-ramas.png)
+
+![Conflicto de merge](imagenes/conflicto-merge.png)
+
+![Marcas de conflicto](imagenes/marcas-conflicto.png)
+
 ## Contribuciones
 
 Este repositorio es una práctica individual. Si encuentras algún fallo o quieres
