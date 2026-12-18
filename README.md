@@ -23,6 +23,13 @@ ramas, merges y resolución de conflictos.
 - [JavaScript moderno](frontend/javascript-moderno.md)
 - [Frameworks](frontend/frameworks.md)
 
+### Backend
+
+- [Servidores](backend/servidores.md)
+- [Bases de datos](backend/bases-de-datos.md)
+- [APIs REST](backend/apis-rest.md)
+- [Seguridad](backend/seguridad.md)
+
 ## Contribuciones
 
 Este repositorio es una práctica individual. Si encuentras algún fallo o quieres
