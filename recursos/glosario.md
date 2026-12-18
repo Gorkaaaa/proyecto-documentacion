@@ -7,3 +7,6 @@ Términos que aparecen en la documentación.
 - **Frontend**: parte de la aplicación que ve el usuario.
 - **HTML**: lenguaje de marcas para estructurar páginas.
 - **CSS**: lenguaje de estilos.
+- **REST**: estilo de arquitectura para crear APIs con HTTP.
+- **JSON**: formato de texto para intercambiar datos.
+- **SQL**: lenguaje para consultar bases de datos relacionales.
