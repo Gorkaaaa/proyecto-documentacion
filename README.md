@@ -22,3 +22,8 @@ ramas, merges y resolución de conflictos.
 - [CSS avanzado](frontend/css-avanzado.md)
 - [JavaScript moderno](frontend/javascript-moderno.md)
 - [Frameworks](frontend/frameworks.md)
+
+## Contribuciones
+
+Este repositorio es una práctica individual. Si encuentras algún fallo o quieres
+proponer una mejora puedes abrir un issue en GitHub.
